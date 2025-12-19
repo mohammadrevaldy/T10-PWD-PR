@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Background gelap & horror */
+    background: radial-gradient(circle at top, #1a1a1a, #000000);
+}
+
+.card {
+    width: 350px;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+
+    /* Shadow gelap & merah darah */
+    box-shadow: 0 0 30px rgba(150, 0, 0, 0.6);
+    text-align: center;
+    border: 1px solid #330000;
+}
+
+.card h2 {
+    color: #b30000;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.7);
+}
+
+.desc {
+    color: #888;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    color: #cccccc;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    outline: none;
+    background: #111;
+    color: #eee;
+}
+
+input::placeholder {
+    color: #666;
+}
+
+input:focus {
+    border-color: #b30000;
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.5);
+}
+
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #5a0000, #b30000);
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #b30000, #ff0000);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
+}
+
+p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+a {
+    color: #b30000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ff0000;
+}
